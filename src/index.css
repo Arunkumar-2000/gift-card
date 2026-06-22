@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Custom Colors */
+:root {
+  --baby-pink: #FFD6E8;
+  --lavender: #DCC6FF;
+  --sky-blue: #D8F3FF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    var(--baby-pink),
+    #ffffff,
+    var(--sky-blue)
+  );
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.3);
+}
